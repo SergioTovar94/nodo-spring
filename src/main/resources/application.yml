@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: nodo
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=nodo_db;encrypt=true;trustServerCertificate=true
+    username: dba
+    password: Controldoc2024
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
